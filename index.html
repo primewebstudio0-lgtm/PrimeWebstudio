@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PrimeClean Solutions | Professional Office Cleaning Services</title>
+    <meta
+      name="description"
+      content="PrimeClean Solutions offers premium, eco-friendly office cleaning services to keep your workspace spotless, healthy, and welcoming."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+/* PrimeClean Solutions - Embedded styles (always loads) */
+:root{--bg:#050816;--bg-elevated:#0b1020;--bg-soft:#0f172a;--accent:#38bdf8;--accent-soft:rgba(56,189,248,0.12);--accent-strong:#0ea5e9;--text:#e5e7eb;--text-muted:#9ca3af;--border-subtle:#1f2937;--border-strong:rgba(148,163,184,0.4);--radius-lg:18px;--radius-full:999px;--shadow-soft:0 24px 80px rgba(15,23,42,0.75);--shadow-subtle:0 18px 40px rgba(15,23,42,0.55)}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0;font-family:'Inter',system-ui,-apple-system,sans-serif;background:radial-gradient(circle at top,#0b1120 0,#020617 45%,#020617 100%);color:var(--text);-webkit-font-smoothing:antialiased}
+body{min-height:100vh}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.container{width:100%;max-width:1120px;margin:0 auto;padding:0 1.5rem}
+.navbar{position:sticky;top:0;z-index:20;backdrop-filter:blur(18px);background:linear-gradient(to bottom,rgba(2,6,23,0.92),rgba(2,6,23,0.7),transparent);border-bottom:1px solid rgba(148,163,184,0.14)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;padding:0.9rem 0}
+.logo{display:inline-flex;align-items:center;gap:0.55rem}
+.logo-mark{width:2.1rem;height:2.1rem;border-radius:14px;background:radial-gradient(circle at 30% 0%,#e0f2fe,#0ea5e9 35%,#0369a1 80%);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1.1rem;color:#0b1120;box-shadow:0 14px 32px rgba(56,189,248,0.65)}
+.logo-text{font-weight:600;letter-spacing:0.04em;font-size:0.98rem}
+.logo-text span{font-weight:400;opacity:0.9}
+.nav-links{display:flex;align-items:center;gap:1.25rem;font-size:0.9rem}
+.nav-links a{color:var(--text-muted);transition:color 0.2s ease,transform 0.17s ease}
+.nav-links a:hover{color:var(--text);transform:translateY(-1px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:0.35rem;padding:0.7rem 1.3rem;border-radius:var(--radius-full);border:1px solid transparent;font-size:0.9rem;font-weight:500;cursor:pointer;transition:background-color 0.18s ease,border-color 0.18s ease,box-shadow 0.2s ease,transform 0.17s ease}
+.btn-small{padding:0.5rem 1rem;font-size:0.84rem}
+.btn.primary{background:linear-gradient(135deg,var(--accent),var(--accent-strong));color:#0b1120;box-shadow:0 18px 45px rgba(56,189,248,0.6)}
+.btn.primary:hover{box-shadow:0 22px 55px rgba(56,189,248,0.75);transform:translateY(-1px)}
+.btn.ghost{background:transparent;border-color:rgba(148,163,184,0.5);color:var(--text)}
+.btn.ghost:hover{border-color:var(--accent);background:rgba(15,23,42,0.95)}
+.btn.full-width{width:100%}
+.hero{padding:3.25rem 0 3.5rem}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1.1fr);gap:2.25rem;align-items:center}
+.hero-content h1{font-size:clamp(2.3rem,3.1vw + 1rem,3.2rem);line-height:1.1;margin:0.35rem 0 0.75rem}
+.hero-subtitle{margin:0;color:var(--text-muted);font-size:0.98rem;max-width:32rem}
+.eyebrow{display:inline-flex;align-items:center;gap:0.4rem;padding:0.12rem 0.5rem;border-radius:999px;background:rgba(15,23,42,0.9);color:var(--accent);font-size:0.7rem;font-weight:500;text-transform:uppercase;letter-spacing:0.14em;border:1px solid rgba(56,189,248,0.4)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:0.9rem;margin:1.45rem 0 1.5rem}
+.hero-highlights{display:grid;grid-template-columns:repeat(auto-fit,minmax(10rem,1fr));gap:0.9rem}
+.hero-stat{padding:0.8rem 1rem;border-radius:14px;border:1px solid rgba(148,163,184,0.35);background:radial-gradient(circle at top left,rgba(15,118,215,0.35),rgba(15,23,42,0.9));box-shadow:0 16px 45px rgba(15,23,42,0.8)}
+.stat-label{display:block;font-size:0.72rem;text-transform:uppercase;color:rgba(148,163,184,0.9);letter-spacing:0.12em;margin-bottom:0.15rem}
+.stat-value{font-size:0.9rem;font-weight:500}
+.hero-card{border-radius:22px;background:radial-gradient(circle at top,#0b1120,#020617);border:1px solid rgba(148,163,184,0.45);box-shadow:var(--shadow-soft);padding:1.6rem 1.5rem 1.4rem;position:relative;overflow:hidden}
+.hero-card::before{content:'';position:absolute;inset:-30%;background:radial-gradient(circle at 10% 0%,rgba(59,130,246,0.3),transparent 55%),radial-gradient(circle at 90% 0%,rgba(56,189,248,0.25),transparent 50%);opacity:0.8;mix-blend-mode:screen;pointer-events:none}
+.hero-card>*{position:relative}
+.hero-image{width:calc(100% + 3rem);margin:-1.6rem -1.5rem 1rem -1.5rem;border-radius:22px 22px 0 0;object-fit:cover;height:200px}
+.card-header h2{margin:0 0 0.35rem;font-size:1.2rem}
+.card-header p{margin:0;font-size:0.9rem;color:var(--text-muted)}
+.checklist{list-style:none;margin:1.1rem 0;padding:0}
+.checklist li{position:relative;padding-left:1.55rem;font-size:0.9rem;margin-bottom:0.55rem;color:var(--text-muted)}
+.checklist li::before{content:'✓';position:absolute;left:0;top:0.12rem;width:1.05rem;height:1.05rem;border-radius:999px;background:rgba(34,197,94,0.13);border:1px solid rgba(34,197,94,0.7);display:flex;align-items:center;justify-content:center;font-size:0.7rem;color:#4ade80}
+.card-note{margin:0;font-size:0.85rem;color:rgba(209,213,219,0.9)}
+.section{padding:3.3rem 0}
+.section-alt{background:radial-gradient(circle at 10% 0%,rgba(15,118,215,0.2),rgba(15,23,42,0.98));border-top:1px solid rgba(148,163,184,0.18);border-bottom:1px solid rgba(148,163,184,0.18)}
+.section-header{max-width:38rem;text-align:left;margin-bottom:2.1rem}
+.section-header h2{margin:0.35rem 0 0.5rem;font-size:1.6rem}
+.section-header p{margin:0;font-size:0.94rem;color:var(--text-muted)}
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem}
+.card{border-radius:var(--radius-lg);background:radial-gradient(circle at top,rgba(15,23,42,0.98),#020617);border:1px solid rgba(148,163,184,0.4);padding:1.4rem 1.3rem 1.35rem;box-shadow:var(--shadow-subtle)}
+.service-card-image-wrap{margin:-1.4rem -1.3rem 1rem -1.3rem;border-radius:var(--radius-lg) var(--radius-lg) 0 0;overflow:hidden}
+.service-card-image{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.card h3{margin:0 0 0.4rem;font-size:1.05rem}
+.card p{margin:0 0 0.7rem;font-size:0.9rem;color:var(--text-muted)}
+.bullet-list{list-style:none;padding:0;margin:0}
+.bullet-list li{position:relative;padding-left:1.1rem;margin-bottom:0.35rem;font-size:0.88rem;color:rgba(209,213,219,0.9)}
+.bullet-list li::before{content:'';position:absolute;top:0.52rem;left:0.3rem;width:5px;height:5px;border-radius:999px;background:var(--accent)}
+.two-column{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1.1fr);gap:2rem;align-items:start}
+.feature h3{margin:0 0 0.25rem;font-size:0.95rem}
+.feature p{margin:0;font-size:0.86rem;color:var(--text-muted)}
+.highlight-panel{border-radius:18px;background:radial-gradient(circle at top,rgba(15,118,215,0.3),rgba(15,23,42,0.98));border:1px solid rgba(148,163,184,0.4);padding:1.4rem 1.3rem;box-shadow:var(--shadow-soft)}
+.highlight-panel-image{width:100%;border-radius:12px;aspect-ratio:16/10;object-fit:cover;margin-bottom:1rem}
+.highlight-panel h3{margin:0 0 0.45rem;font-size:1.05rem}
+.highlight-panel p{margin:0 0 0.65rem;font-size:0.9rem;color:rgba(226,232,240,0.98)}
+.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem 1.6rem}
+.steps li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0.85rem;align-items:flex-start}
+.step-number{width:1.9rem;height:1.9rem;border-radius:999px;background:rgba(15,23,42,0.98);border:1px solid rgba(148,163,184,0.8);display:flex;align-items:center;justify-content:center;font-size:0.88rem;font-weight:500;color:rgba(248,250,252,0.95)}
+.steps h3{margin:0 0 0.18rem;font-size:0.98rem}
+.steps p{margin:0;font-size:0.86rem;color:var(--text-muted)}
+.contact-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.3fr);gap:2.1rem;align-items:start}
+.contact-form{margin:0}
+.form-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0.9rem}
+.form-field{margin-bottom:0.85rem}
+.form-field label{display:block;margin-bottom:0.25rem;font-size:0.8rem;color:rgba(148,163,184,0.96)}
+.form-field input,.form-field select,.form-field textarea{width:100%;padding:0.6rem 0.7rem;border-radius:11px;border:1px solid rgba(55,65,81,0.9);background:rgba(15,23,42,0.97);color:var(--text);font:inherit;font-size:0.88rem;outline:none;transition:border-color 0.18s ease,box-shadow 0.18s ease,background-color 0.18s ease}
+.form-field input::placeholder,.form-field textarea::placeholder{color:rgba(107,114,128,0.9)}
+.form-field input:focus,.form-field select:focus,.form-field textarea:focus{border-color:var(--accent);box-shadow:0 0 0 1px rgba(56,189,248,0.6);background:#020617}
+.form-footnote{margin:0.7rem 0 0;font-size:0.75rem;color:rgba(148,163,184,0.9)}
+.footer{border-top:1px solid rgba(30,64,175,0.7);padding:1.4rem 0 1.6rem;background:radial-gradient(circle at top,rgba(30,64,175,0.3),#020617)}
+.footer-inner{display:flex;align-items:flex-start;justify-content:space-between;gap:2rem;font-size:0.82rem;color:rgba(156,163,175,0.95)}
+.footer-left p{margin:0.35rem 0 0;max-width:22rem}
+.footer-right{text-align:right}
+.footer-note{margin:0 0 0.2rem}
+.footer-meta{margin:0;font-size:0.78rem;color:rgba(148,163,184,0.9)}
+@media(max-width:960px){.hero-grid{grid-template-columns:minmax(0,1.2fr)}.hero-card{order:-1}.grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}.two-column,.contact-grid{grid-template-columns:minmax(0,1fr)}.footer-inner{flex-direction:column;align-items:flex-start}.footer-right{text-align:left}}
+@media(max-width:720px){.nav-links{display:none}.hero{padding-top:2.3rem}.section{padding:2.6rem 0}.grid-3,.steps,.form-row,.grid-2{grid-template-columns:minmax(0,1fr)}.hero-card{margin-top:0.2rem}}
+    </style>
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-inner">
+        <div class="logo">
+          <span class="logo-mark">P</span>
+          <span class="logo-text">PrimeClean<span> Solutions</span></span>
+        </div>
+        <nav class="nav-links">
+          <a href="#services">Services</a>
+          <a href="#why-us">Why Us</a>
+          <a href="#process">Our Process</a>
+          <a href="#contact" class="btn btn-small primary">Get a Quote</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="eyebrow">Professional Office Cleaning Services</p>
+            <h1>Premium cleaning for a spotless, productive workplace.</h1>
+            <p class="hero-subtitle">
+              PrimeClean Solutions keeps your offices, lobbies, and conference rooms pristine with
+              eco-friendly products and trained professionals—so your team can focus on what they do
+              best.
+            </p>
+            <div class="hero-actions">
+              <a href="#contact" class="btn primary">Request a Free Quote</a>
+              <a href="#services" class="btn ghost">View Services</a>
+            </div>
+            <div class="hero-highlights">
+              <div class="hero-stat">
+                <span class="stat-label">Flexible scheduling</span>
+                <span class="stat-value">Daily · Weekly · Monthly</span>
+              </div>
+              <div class="hero-stat">
+                <span class="stat-label">Health-focused</span>
+                <span class="stat-value">Eco-friendly & non-toxic</span>
+              </div>
+              <div class="hero-stat">
+                <span class="stat-label">Professional team</span>
+                <span class="stat-value">Trained & insured staff</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-card">
+            <img src="images/hero-office.jpg" alt="Clean, modern office space" class="hero-image" />
+            <div class="card-header">
+              <h2>Clean today, confident tomorrow.</h2>
+              <p>
+                Tailored cleaning plans that fit your workspace, schedule, and standards of
+                professionalism.
+              </p>
+            </div>
+            <ul class="checklist">
+              <li>Comprehensive cleaning for offices, lobbies & conference rooms</li>
+              <li>High-touch surface disinfection & sanitization</li>
+              <li>Restrooms, kitchens, and common areas maintained</li>
+              <li>Quality checks and detailed reporting</li>
+            </ul>
+            <div class="card-footer">
+              <p class="card-note">
+                Share your schedule and requirements — we’ll design a customized plan within 24
+                hours.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section">
+        <div class="container">
+          <header class="section-header">
+            <p class="eyebrow">Services</p>
+            <h2>Cleaning services tailored to how your office works.</h2>
+            <p>
+              From daily upkeep to deep cleaning and specialized sanitization, PrimeClean Solutions
+              adapts to your space, your team, and your schedule.
+            </p>
+          </header>
+          <div class="grid-3">
+            <article class="card service-card">
+              <div class="service-card-image-wrap">
+                <img src="images/workspace-clean.jpg" alt="Routine office cleaning" class="service-card-image" />
+              </div>
+              <h3>Routine Office Cleaning</h3>
+              <p>
+                Daily or scheduled cleaning for desks, workstations, and open-plan areas to keep
+                your office consistently fresh and organized.
+              </p>
+              <ul class="bullet-list">
+                <li>Dusting & surface wipe-down</li>
+                <li>Trash removal & recycling</li>
+                <li>Vacuuming & floor care</li>
+              </ul>
+            </article>
+            <article class="card service-card">
+              <div class="service-card-image-wrap">
+                <img src="images/hero-office.jpg" alt="Common areas and facilities" class="service-card-image" />
+              </div>
+              <h3>Common Areas & Facilities</h3>
+              <p>
+                High-traffic spaces like lobbies, hallways, kitchens, and restrooms cleaned to
+                maintain a spotless first impression.
+              </p>
+              <ul class="bullet-list">
+                <li>Restroom sanitization & restocking</li>
+                <li>Kitchen & breakroom cleaning</li>
+                <li>Glass, doors & touchpoints</li>
+              </ul>
+            </article>
+            <article class="card service-card">
+              <div class="service-card-image-wrap">
+                <img src="images/cleaning-professional.jpg" alt="Deep cleaning and sanitization" class="service-card-image" />
+              </div>
+              <h3>Deep Cleaning & Sanitization</h3>
+              <p>
+                Scheduled deep cleans and specialized disinfection for a healthier workplace that
+                meets the highest hygiene standards.
+              </p>
+              <ul class="bullet-list">
+                <li>High-touch surface disinfection</li>
+                <li>Detail cleaning for hard-to-reach areas</li>
+                <li>Custom sanitization protocols</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="why-us" class="section section-alt">
+        <div class="container two-column">
+          <div>
+            <p class="eyebrow">Why PrimeClean Solutions</p>
+            <h2>A healthier, more professional workspace—every single day.</h2>
+            <p>
+              We combine eco-friendly products, trained professionals, and a rigorous quality
+              process to create a hygienic environment that supports employee well-being and
+              impresses every visitor.
+            </p>
+            <div class="grid-2 features">
+              <div class="feature">
+                <h3>Eco-conscious products</h3>
+                <p>Non-toxic, environmentally safe cleaning solutions that protect your team.</p>
+              </div>
+              <div class="feature">
+                <h3>Trained & insured staff</h3>
+                <p>Professionals vetted, trained, and fully insured for your peace of mind.</p>
+              </div>
+              <div class="feature">
+                <h3>Flexible scheduling</h3>
+                <p>Cleaning plans aligned with your office hours and operational needs.</p>
+              </div>
+              <div class="feature">
+                <h3>Quality assurance</h3>
+                <p>Regular performance checks and feedback loops to uphold standards.</p>
+              </div>
+            </div>
+          </div>
+          <div class="highlight-panel">
+            <img src="images/cleaning-professional.jpg" alt="Our professional cleaning team" class="highlight-panel-image" />
+            <h3>Our commitment to your workspace</h3>
+            <p>
+              Our goal is to deliver a consistently clean, safe, and welcoming environment that
+              reflects your company’s professionalism and commitment to excellence.
+            </p>
+            <ul class="bullet-list">
+              <li>Custom checklists for every site</li>
+              <li>Documented procedures & sign-offs</li>
+              <li>Responsive support for special requests</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="process" class="section">
+        <div class="container">
+          <header class="section-header">
+            <p class="eyebrow">How It Works</p>
+            <h2>Simple, transparent onboarding process.</h2>
+            <p>
+              We make it easy to transition from your current setup and start enjoying a cleaner,
+              healthier office in just a few steps.
+            </p>
+          </header>
+          <ol class="steps">
+            <li>
+              <span class="step-number">1</span>
+              <div>
+                <h3>Site walkthrough & assessment</h3>
+                <p>
+                  We visit your workspace, review your current setup, and understand your cleaning
+                  priorities and schedule.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="step-number">2</span>
+              <div>
+                <h3>Custom cleaning plan</h3>
+                <p>
+                  We design a tailored checklist and frequency plan that fits your office size,
+                  traffic, and budget.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="step-number">3</span>
+              <div>
+                <h3>Professional onboarding</h3>
+                <p>
+                  Our trained, insured team is introduced to your site with clear protocols and
+                  points of contact.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="step-number">4</span>
+              <div>
+                <h3>Ongoing quality checks</h3>
+                <p>
+                  Regular inspections, feedback channels, and performance reviews to ensure we
+                  consistently meet your standards.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="contact" class="section section-alt">
+        <div class="container contact-grid">
+          <div>
+            <p class="eyebrow">Request a Free Quote</p>
+            <h2>Tell us about your workspace.</h2>
+            <p>
+              Share a few details about your office and ideal schedule. We’ll respond with a
+              customized cleaning proposal within one business day.
+            </p>
+            <ul class="bullet-list">
+              <li>No obligation, no hidden fees</li>
+              <li>Plans for small offices to large campuses</li>
+              <li>Evening, overnight, or daytime availability</li>
+            </ul>
+          </div>
+          <form class="card contact-form" action="#" method="post">
+            <div class="form-row">
+              <div class="form-field">
+                <label for="name">Full name</label>
+                <input type="text" id="name" name="name" placeholder="Alex Johnson" required />
+              </div>
+              <div class="form-field">
+                <label for="company">Company</label>
+                <input
+                  type="text"
+                  id="company"
+                  name="company"
+                  placeholder="Your Company Name"
+                  required
+                />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="email">Work email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="you@company.com"
+                  required
+                />
+              </div>
+              <div class="form-field">
+                <label for="phone">Phone</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="+1 (555) 000-0000"
+                  required
+                />
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="size">Office size</label>
+              <select id="size" name="size" required>
+                <option value="">Select an option</option>
+                <option value="small">Up to 2,500 sq ft</option>
+                <option value="medium">2,500–10,000 sq ft</option>
+                <option value="large">10,000–25,000 sq ft</option>
+                <option value="enterprise">25,000+ sq ft</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="frequency">Preferred cleaning frequency</label>
+              <select id="frequency" name="frequency" required>
+                <option value="">Select an option</option>
+                <option value="daily">Daily</option>
+                <option value="weekly">Weekly</option>
+                <option value="biweekly">Bi-weekly</option>
+                <option value="monthly">Monthly</option>
+                <option value="custom">Custom schedule</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="message">Additional details or requirements</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Tell us about your workspace, current cleaning setup, and any special requirements."
+              ></textarea>
+            </div>
+            <button type="submit" class="btn primary full-width">Submit Request</button>
+            <p class="form-footnote">
+              By submitting this form, you agree to be contacted about cleaning services for your
+              office. We respect your time and your inbox.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <div class="logo">
+            <span class="logo-mark">P</span>
+            <span class="logo-text">PrimeClean<span> Solutions</span></span>
+          </div>
+          <p>Premium, eco-conscious office cleaning that supports a healthier, more productive workplace.</p>
+        </div>
+        <div class="footer-right">
+          <p class="footer-note">Set a new standard of cleanliness for your team and your clients.</p>
+          <p class="footer-meta">© <span id="year"></span> PrimeClean Solutions. All rights reserved.</p>
+          <p class="email">EMAIL: primewebstudio0@gmail.com </p>
+        </div>
+      </div>
+      
+    </footer>
+  </body>
+  </html>
+
